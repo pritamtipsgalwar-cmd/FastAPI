@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Management Dashboard</title>
+    <link rel="stylesheet" href="/static/dashboard.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>👨‍⚕️ PatientHub</h2>
+            </div>
+            <nav class="nav-menu">
+                <a href="/" class="nav-item active" data-section="dashboard">Dashboard</a>
+                <a href="/docs" class="nav-item">API Docs</a>
+                <a href="/static/about.html" class="nav-item">About</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header">
+                <h1>Patient Management System</h1>
+                <p class="subtitle">View, sort, and manage patient data</p>
+            </header>
+
+            <!-- Controls Section -->
+            <div class="controls-section">
+                <div class="control-group">
+                    <h3>Sort Options</h3>
+                    <div class="button-grid">
+                        <button class="btn btn-sort" onclick="sortPatients('age', this)">📊 Age</button>
+                        <button class="btn btn-sort" onclick="sortPatients('weight', this)">⚖️ Weight</button>
+                        <button class="btn btn-sort" onclick="sortPatients('height', this)">📏 Height</button>
+                        <button class="btn btn-sort" onclick="sortPatients('bmi', this)">💪 BMI</button>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <h3>Order</h3>
+                    <div class="button-grid">
+                        <button class="btn btn-order active" onclick="setOrder('asc', this)">⬆️ Ascending</button>
+                        <button class="btn btn-order" onclick="setOrder('desc', this)">⬇️ Descending</button>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <h3>Actions</h3>
+                    <div class="button-grid">
+                        <button class="btn btn-action" onclick="loadPatients()">🔄 Refresh</button>
+                        <button class="btn btn-action" onclick="resetSort()">⚙️ Reset</button>
+                    </div>
+                </div>
+
+                <div class="search-group">
+                    <h3>Search</h3>
+                    <input type="text" id="searchInput" placeholder="Search by ID or name..." onkeyup="searchPatients()">
+                </div>
+            </div>
+
+            <!-- Stats Section -->
+            <div class="stats-section">
+                <div class="stat-card">
+                    <h4>Total Patients</h4>
+                    <p id="totalPatients" class="stat-value">0</p>
+                </div>
+                <div class="stat-card">
+                    <h4>Average Age</h4>
+                    <p id="avgAge" class="stat-value">0</p>
+                </div>
+                <div class="stat-card">
+                    <h4>Average BMI</h4>
+                    <p id="avgBMI" class="stat-value">0</p>
+                </div>
+                <div class="stat-card">
+                    <h4>Average Weight</h4>
+                    <p id="avgWeight" class="stat-value">0</p>
+                </div>
+            </div>
+
+            <!-- Table Section -->
+            <div class="table-section">
+                <h2>Patient Records</h2>
+                <div class="table-wrapper">
+                    <table id="patientTable" class="patient-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Age</th>
+                                <th>Height (cm)</th>
+                                <th>Weight (kg)</th>
+                                <th>BMI</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableBody">
+                            <tr class="loading">
+                                <td colspan="7">Loading patients...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/static/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Management API</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>👨‍⚕️ Patient Management API</h1>
+        <p class="subtitle">A modern FastAPI application for managing patient data efficiently and securely</p>
+
+        <div class="button-group">
+            <button class="btn btn-primary" onclick="window.location.href='/docs'">📖 View API Docs</button>
+            <button class="btn btn-secondary" onclick="window.location.href='/redoc'">📚 ReDoc</button>
+        </div>
+
+        <div class="api-section">
+            <h2>🔌 Available Endpoints</h2>
+            
+            <div class="endpoint">
+                <span class="method">GET</span>
+                <span class="path">/</span>
+                <p class="description">Home page (you are here)</p>
+            </div>
+
+            <div class="endpoint">
+                <span class="method">GET</span>
+                <span class="path">/patient/{patient_id}</span>
+                <p class="description">Retrieve a specific patient by ID</p>
+                <p class="description" style="margin-top: 5px; font-size: 0.85em;">Example: <code>/patient/1</code></p>
+            </div>
+
+            <div class="endpoint">
+                <span class="method">GET</span>
+                <span class="path">/view</span>
+                <p class="description">View all patients in the database</p>
+            </div>
+
+            <div class="endpoint">
+                <span class="method">GET</span>
+                <span class="path">/sort</span>
+                <p class="description">Sort patients by age, weight, height, or BMI</p>
+                <p class="description" style="margin-top: 5px; font-size: 0.85em;">Query params: <code>sort_by</code> (required), <code>order</code> (asc/desc, default: asc)</p>
+                <p class="description" style="margin-top: 5px; font-size: 0.85em;">Example: <code>/sort?sort_by=age&order=desc</code></p>
+            </div>
+
+            <div class="endpoint">
+                <span class="method">GET</span>
+                <span class="path">/about</span>
+                <p class="description">Learn about this API</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>✨ Built with FastAPI | Python | Modern Web Technologies</p>
+            <p>Running on: <strong>http://127.0.0.1:8000</strong></p>
+        </div>
+    </div>
+</body>
+</html>

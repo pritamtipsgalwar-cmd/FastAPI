@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Amit Sharma",
+    "age": 28,
+    "city": "Delhi",
+    "height": 175,
+    "weight": 70,
+    "bmi": 22.86
+  },
+  {
+    "id": 2,
+    "name": "Priya Mehta",
+    "age": 25,
+    "city": "Mumbai",
+    "height": 160,
+    "weight": 55,
+    "bmi": 21.48
+  },
+  {
+    "id": 3,
+    "name": "Rohan Verma",
+    "age": 32,
+    "city": "Bengaluru",
+    "height": 180,
+    "weight": 80,
+    "bmi": 24.69
+  },
+  {
+    "id": 4,
+    "name": "Sneha Kapoor",
+    "age": 29,
+    "city": "Chennai",
+    "height": 165,
+    "weight": 58,
+    "bmi": 21.3
+  },
+  {
+    "id": 5,
+    "name": "Arjun Singh",
+    "age": 35,
+    "city": "Pune",
+    "height": 170,
+    "weight": 68,
+    "bmi": 23.53
+  },
+  {
+    "id": 6,
+    "name": "Neha Patil",
+    "age": 30,
+    "city": "Hyderabad",
+    "height": 162,
+    "weight": 60,
+    "bmi": 22.86
+  },
+  {
+    "id": 7,
+    "name": "Vikas Yadav",
+    "age": 27,
+    "city": "Jaipur",
+    "height": 177,
+    "weight": 74,
+    "bmi": 23.62
+  },
+  {
+    "id": 8,
+    "name": "Kavita Joshi",
+    "age": 31,
+    "city": "Ahmedabad",
+    "height": 158,
+    "weight": 54,
+    "bmi": 21.63
+  },
+  {
+    "id": 9,
+    "name": "Manish Kumar",
+    "age": 40,
+    "city": "Kolkata",
+    "height": 172,
+    "weight": 78,
+    "bmi": 26.37
+  },
+  {
+    "id": 10,
+    "name": "Anjali Nair",
+    "age": 26,
+    "city": "Kochi",
+    "height": 164,
+    "weight": 57,
+    "bmi": 21.19
+  }
+]

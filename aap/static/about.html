@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Patient Management System</title>
+    <link rel="stylesheet" href="/static/dashboard.css">
+    <link rel="stylesheet" href="/static/about.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>👨‍⚕️ PatientHub</h2>
+            </div>
+            <nav class="nav-menu">
+                <a href="/" class="nav-item">Dashboard</a>
+                <a href="/docs" class="nav-item">API Docs</a>
+                <a href="/about" class="nav-item active">About</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header">
+                <h1>About Patient Management System</h1>
+                <p class="subtitle">Learn more about this project</p>
+            </header>
+
+            <!-- About Content -->
+            <div class="about-container">
+                <!-- Overview Section -->
+                <section class="about-section">
+                    <div class="section-icon">📋</div>
+                    <h2>Project Overview</h2>
+                    <p>
+                        The Patient Management System is a modern web application built with FastAPI and Python that 
+                        allows healthcare professionals to efficiently manage, view, and analyze patient data. This system 
+                        provides comprehensive tools for sorting, searching, and displaying patient health information.
+                    </p>
+                </section>
+
+                <!-- Features Section -->
+                <section class="about-section">
+                    <div class="section-icon">✨</div>
+                    <h2>Key Features</h2>
+                    <ul class="features-list">
+                        <li><strong>Patient Management:</strong> View and manage all patient records in one place</li>
+                        <li><strong>Smart Sorting:</strong> Sort patients by age, weight, height, or BMI with ascending/descending options</li>
+                        <li><strong>BMI Categorization:</strong> Automatic BMI calculation and health status classification</li>
+                        <li><strong>Real-time Search:</strong> Quickly find patients by ID or name</li>
+                        <li><strong>Statistical Analysis:</strong> View average age, BMI, and weight across all patients</li>
+                        <li><strong>Responsive Design:</strong> Works seamlessly on desktop, tablet, and mobile devices</li>
+                        <li><strong>Interactive Dashboard:</strong> Modern UI with smooth animations and intuitive controls</li>
+                        <li><strong>RESTful API:</strong> Complete API documentation and endpoints for integration</li>
+                    </ul>
+                </section>
+
+                <!-- Technology Stack -->
+                <section class="about-section">
+                    <div class="section-icon">⚙️</div>
+                    <h2>Technology Stack</h2>
+                    <div class="tech-grid">
+                        <div class="tech-card">
+                            <h3>Backend</h3>
+                            <ul>
+                                <li>FastAPI - Modern Python web framework</li>
+                                <li>Python 3.x - Programming language</li>
+                                <li>Uvicorn - ASGI server</li>
+                                <li>Pydantic - Data validation</li>
+                            </ul>
+                        </div>
+                        <div class="tech-card">
+                            <h3>Frontend</h3>
+                            <ul>
+                                <li>HTML5 - Markup structure</li>
+                                <li>CSS3 - Modern styling & animations</li>
+                                <li>JavaScript - Interactive functionality</li>
+                                <li>Responsive Design - Mobile-first approach</li>
+                            </ul>
+                        </div>
+                        <div class="tech-card">
+                            <h3>Database</h3>
+                            <ul>
+                                <li>JSON - Data storage format</li>
+                                <li>patients.json - Patient records database</li>
+                                <li>File-based storage - Simple & portable</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- API Endpoints -->
+                <section class="about-section">
+                    <div class="section-icon">🔌</div>
+                    <h2>Available API Endpoints</h2>
+                    <div class="endpoints-grid">
+                        <div class="endpoint-card">
+                            <span class="method get">GET</span>
+                            <p><strong>/</strong></p>
+                            <p class="endpoint-desc">Home page / Dashboard</p>
+                        </div>
+                        <div class="endpoint-card">
+                            <span class="method get">GET</span>
+                            <p><strong>/view</strong></p>
+                            <p class="endpoint-desc">Get all patients</p>
+                        </div>
+                        <div class="endpoint-card">
+                            <span class="method get">GET</span>
+                            <p><strong>/patient/{patient_id}</strong></p>
+                            <p class="endpoint-desc">Get specific patient</p>
+                        </div>
+                        <div class="endpoint-card">
+                            <span class="method get">GET</span>
+                            <p><strong>/sort</strong></p>
+                            <p class="endpoint-desc">Sort patients by criteria</p>
+                        </div>
+                        <div class="endpoint-card">
+                            <span class="method get">GET</span>
+                            <p><strong>/about</strong></p>
+                            <p class="endpoint-desc">About this API</p>
+                        </div>
+                        <div class="endpoint-card">
+                            <span class="method get">GET</span>
+                            <p><strong>/docs</strong></p>
+                            <p class="endpoint-desc">Interactive API documentation</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- BMI Categories -->
+                <section class="about-section">
+                    <div class="section-icon">💪</div>
+                    <h2>BMI Health Status Categories</h2>
+                    <div class="bmi-categories">
+                        <div class="category underweight">
+                            <h4>Underweight</h4>
+                            <p>BMI &lt; 18.5</p>
+                        </div>
+                        <div class="category normal">
+                            <h4>Normal Weight</h4>
+                            <p>BMI 18.5 - 24.9</p>
+                        </div>
+                        <div class="category overweight">
+                            <h4>Overweight</h4>
+                            <p>BMI 25 - 29.9</p>
+                        </div>
+                        <div class="category obese">
+                            <h4>Obese</h4>
+                            <p>BMI ≥ 30</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- How to Use -->
+                <section class="about-section">
+                    <div class="section-icon">📚</div>
+                    <h2>How to Use</h2>
+                    <ol class="how-to-list">
+                        <li><strong>View Patients:</strong> Go to the Dashboard to see all patient records in a table format</li>
+                        <li><strong>Sort Data:</strong> Click on Age, Weight, Height, or BMI buttons to sort the data</li>
+                        <li><strong>Change Order:</strong> Toggle between Ascending and Descending order</li>
+                        <li><strong>Search Patients:</strong> Use the search box to find patients by ID or name</li>
+                        <li><strong>View Statistics:</strong> Check the stats cards for average patient data</li>
+                        <li><strong>Check BMI Status:</strong> See health status indicators in the Status column</li>
+                        <li><strong>API Integration:</strong> Use the /docs endpoint for detailed API documentation</li>
+                        <li><strong>Refresh Data:</strong> Click the Refresh button to reload all patient records</li>
+                    </ol>
+                </section>
+
+                <!-- Contact & Support -->
+                <section class="about-section">
+                    <div class="section-icon">📞</div>
+                    <h2>Contact & Support</h2>
+                    <p>
+                        This is a modern patient management system designed to streamline healthcare data management. 
+                        For technical support, API documentation, or feature requests, please refer to the API documentation 
+                        section or contact the development team.
+                    </p>
+                    <div class="info-box">
+                        <p><strong>Version:</strong> 1.0.0</p>
+                        <p><strong>Built with:</strong> FastAPI, Python, HTML5, CSS3, JavaScript</p>
+                        <p><strong>Last Updated:</strong> February 2026</p>
+                    </div>
+                </section>
+
+                <!-- Action Buttons -->
+                <div class="action-buttons">
+                    <a href="/" class="btn btn-primary">🏠 Back to Dashboard</a>
+                    <a href="/docs" class="btn btn-secondary">📖 View API Docs</a>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
